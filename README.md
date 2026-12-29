@@ -1,6 +1,6 @@
 # Music trainer
 
-A phone-friendly app for learning music theory and training your ear, with lessons, exams, a synth to try sounds on, a song sketchpad with audio and MIDI export, a hearing report, a tuner, a beat maker and a vibe guide for modular synths.
+A phone-friendly app for learning music theory and training your ear, with lessons, exams, a synth to try sounds on, a song sketchpad with audio and MIDI export, a hearing report, a tuner, a beat maker and a vibe guide for modular synths. Final exams give patch cards and a weekly boss challenge gives a jam idea, both written for the modules you choose under Jam, My setup.
 
 **Open the app:** https://srvisser.github.io/music-trainer/
 
@@ -15,6 +15,10 @@ On an iPhone or iPad, open the link in Safari, tap Share and choose Add to Home 
 ## Keeping progress
 
 Saved progress uses the ids of chapters and lessons, such as `c4.6.2`. Add a new chapter with `putCh` in `app/index.html` and give it a new id. Never change or reuse an existing id, and never rename the storage key `mtt`.
+
+## Modules
+
+`RIGK` in `app/index.html` lists the modules the app knows. Never change or reuse a key: saved setups and setup codes use them.
 
 ## Credits
 
