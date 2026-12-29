@@ -192,3 +192,7 @@ html[data-skin=sea]{color-scheme:dark!important;--bg:#06303a;--ink:#eaf6f1;--sof
 
 /* developer mode */
 .dev{background:var(--ink);color:var(--bg);text-align:center;font-size:14px;font-weight:500;padding:4px 16px}.devt{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.devt .tile{min-height:44px;padding:4px 12px;font-size:14px}.devt p{flex-basis:100%;margin:0;font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+/* modular: the strip of modules, and faders */
+.mst{display:block;width:100%;height:auto;margin:-8px 0 18px}
+[data-skin=modular] .dial input::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:#000;box-shadow:0 0 0 1px #5d5f64}
+[data-skin=modular] .dial input::-webkit-slider-thumb{width:26px;height:44px;margin-top:-18px;border-radius:3px;border:0;background:linear-gradient(90deg,#c79a00,#ffd021 30%,#ffd021 44%,#17130a 44% 56%,#ffd021 56% 70%,#c79a00);box-shadow:0 3px 6px #000c}
