@@ -1,0 +1,30 @@
+vowels.wav
+Eight sung vowels, all on the note C3, half a second each. Made from the Human Voice Dataset by vocobox
+(https://github.com/vocobox/human-voice-dataset). Changed: trimmed, tuned up to exactly C, levelled and joined.
+The MIT License (MIT). Copyright (c) 2014 vocobox
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and
+to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of
+the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
+
+shouts.wav
+Eight shouts, one second each. CC0 1.0 (public domain, https://creativecommons.org/publicdomain/zero/1.0/),
+collected at https://github.com/vladmihaiP/strudel-samples from Freesound. Changed: trimmed, levelled and joined.
+1 https://freesound.org/people/metrostock99/sounds/345086/
+2 https://freesound.org/people/unfa/sounds/155864/
+3 https://freesound.org/people/dastudiospr/sounds/529817/
+4 https://freesound.org/people/metrostock99/sounds/345083/
+5 https://freesound.org/people/Sadiquecat/sounds/802501/
+6 https://freesound.org/people/schroedel/sounds/337727/
+7 https://freesound.org/people/jayfrosting/sounds/333418/
+8 https://freesound.org/people/wenter13/sounds/161507/

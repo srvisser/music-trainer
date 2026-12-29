@@ -23,4 +23,5 @@ Saved progress uses the ids of chapters and lessons, such as `c4.6.2`. Add a new
 ## Credits
 
 - Piano: Salamander Grand Piano by Alexander Holm, CC BY 3.0. Electric piano, guitar and vibraphone: FluidR3 by Frank Wen, CC BY 3.0. Shortened and converted to mono.
+- Vocals in `app/vox/`: sung vowels from the Human Voice Dataset by vocobox (MIT) and shouts from Freesound (CC0). Sources and licences are in `app/vox/LICENSES.txt`.
 - Clef and accidental outlines: Bravura by Steinberg, SIL Open Font License 1.1.
