@@ -10,7 +10,7 @@ On an iPhone or iPad, open the link in Safari, tap Share and choose Add to Home 
 
 - `app/` is the source: `index.html`, `skins.css` for themes, `art.js` for pictures, `snd/` for recorded notes.
 - `web/build.py` builds the website into `docs/`, with the icon and offline use. Run `python3 web/build.py` after every change.
-- `docs/` is served by GitHub Pages. Do not edit it by hand.
+- `docs/` is the built website. Do not edit it by hand. GitHub Pages serves the `gh-pages` branch, which holds only this folder. To update it: `git subtree split --prefix docs -b gh-pages && git push origin gh-pages`.
 
 ## Credits
 
